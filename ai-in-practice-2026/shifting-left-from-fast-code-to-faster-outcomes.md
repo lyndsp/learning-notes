@@ -16,3 +16,4 @@ These improvements have led to 10+ developers being able to work in a "factory s
 
 ## Takeaways
 - Try this approach with two engineers on one epic - pair two very different engineers (e.g. Glen and Lithia, Indran and Ananathu).
+- Use open source orchestrator, e.g. [Orch](https://github.com/oxgeneral/ORCH), [Archon](https://github.com/coleam00/archon).
